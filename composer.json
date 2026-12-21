@@ -29,7 +29,7 @@
         "ext-json": "*",
         "ext-intl": "*",
         "symfony/http-foundation": "7.4.27",
-        "twig/twig": "3.31.1",
+        "twig/twig": "3.32.0",
         "symfony/console": "7.4.27",
         "ext-sqlite3": "*",
         "ext-dom": "*",
